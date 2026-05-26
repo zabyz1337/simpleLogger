@@ -1,0 +1,4 @@
+[26.05.2026, 09:03:10] Application started
+[26.05.2026, 09:03:10] User logged in
+[26.05.2026, 09:03:10] Server connected
+[26.05.2026, 09:03:10] Application finished
